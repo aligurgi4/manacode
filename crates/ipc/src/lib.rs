@@ -11,4 +11,14 @@ pub const PROTOCOL_VERSION: &str = "0.1.0";
 pub const JSONRPC_VERSION: &str = "2.0";
 
 /// Default Unix domain socket file name used by the daemon.
-pub const DEFAULT_SOCKET_FILE_NAME: &str = "manacode.sock";
+pub const DEFAULT_SOCKET_FILE_NAME: &str = "manacoded.sock";
+
+#[cfg(test)]
+mod tests {
+    use super::DEFAULT_SOCKET_FILE_NAME;
+
+    #[test]
+    fn default_socket_file_name_matches_architecture() {
+        assert_eq!(DEFAULT_SOCKET_FILE_NAME, "manacoded.sock");
+    }
+}

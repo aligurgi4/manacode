@@ -1,3 +1,5 @@
+//! Integration tests for core build metadata and Tokio runtime startup.
+
 use manacode_core::{BuildInfo, VERSION};
 
 #[test]

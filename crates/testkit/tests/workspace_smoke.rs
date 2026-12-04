@@ -1,3 +1,5 @@
+//! Smoke tests for shared metadata across workspace crates.
+
 use manacode_core::BuildInfo;
 
 #[test]

@@ -13,4 +13,4 @@ Commit the root `Cargo.lock`, including for this application workspace. Do not i
 
 ## Consequences
 
-Dependency changes update the lockfile and are verified with Cargo's `--locked` option. The lockfile is currently absent and must be generated when registry access is available.
+The root Cargo.lock is committed to version control. Dependency changes must update the lockfile and are verified with Cargo's --locked option to ensure reproducible builds.

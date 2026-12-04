@@ -1,3 +1,5 @@
+//! Smoke tests for the `manacoded` daemon executable.
+
 use std::process::Command;
 
 #[test]

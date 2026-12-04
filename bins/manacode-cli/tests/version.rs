@@ -1,3 +1,5 @@
+//! Integration tests for the CLI version flag and default invocation.
+
 use std::process::Command;
 
 #[test]
