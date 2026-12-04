@@ -1,4 +1,5 @@
 # MANACODE
+<img width="1672" height="941" alt="image" src="https://github.com/user-attachments/assets/395ae9cb-0a72-4fc9-8d15-c774a1263f98" />
 
 MANACODE is a Linux-native All-in-One Multi-AI Workspace. The long-term design
 separates a standalone Rust daemon from a Tauri 2 desktop client and supports
