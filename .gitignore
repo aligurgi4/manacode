@@ -1,0 +1,25 @@
+# Rust build output
+/target/
+
+# Backup files produced by editors and rustc
+**/*.rs.bk
+*.pdb
+
+# Local environment and secrets
+.env
+.env.*
+!.env.example
+
+# Local database files
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+
+# Editor and OS metadata
+.DS_Store
+.idea/
+.vscode/
+
+# Do not ignore Cargo.lock. It is intentionally tracked for reproducible builds.

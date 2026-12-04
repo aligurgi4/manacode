@@ -1,0 +1,15 @@
+[package]
+name = "manacode-cli"
+description = "MANACODE command-line client."
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[dependencies]
+clap.workspace = true
+manacode-core = { path = "../../crates/core" }
+
+[lints]
+workspace = true

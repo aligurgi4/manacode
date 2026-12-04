@@ -1,0 +1,19 @@
+[package]
+name = "manacode-testkit"
+description = "Test support utilities for the MANACODE workspace."
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[dependencies]
+manacode-core = { path = "../core" }
+serde_json.workspace = true
+
+[dev-dependencies]
+manacode-ipc = { path = "../ipc" }
+manacode-store = { path = "../store" }
+
+[lints]
+workspace = true

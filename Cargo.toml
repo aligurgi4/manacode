@@ -1,0 +1,37 @@
+[workspace]
+resolver = "2"
+members = [
+    "crates/core",
+    "crates/ipc",
+    "crates/store",
+    "crates/testkit",
+    "bins/manacoded",
+    "bins/manacode-cli",
+]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.83"
+license = "MIT OR Apache-2.0"
+publish = false
+
+[workspace.dependencies]
+chrono = { version = "=0.4.39", default-features = false, features = ["clock", "std"] }
+clap = { version = "=4.5.23", features = ["derive"] }
+rusqlite = { version = "=0.32.1", features = ["bundled"] }
+serde = { version = "=1.0.217", features = ["derive"] }
+serde_json = "=1.0.134"
+thiserror = "=2.0.9"
+tokio = { version = "=1.43.0", features = ["macros", "rt", "rt-multi-thread"] }
+tracing = "=0.1.41"
+tracing-subscriber = { version = "=0.3.19", features = ["fmt"] }
+
+[workspace.lints.rust]
+unsafe_code = "forbid"
+missing_docs = "warn"
+rust_2018_idioms = "warn"
+unused_qualifications = "warn"
+
+[workspace.lints.clippy]
+all = "warn"
