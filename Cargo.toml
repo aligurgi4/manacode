@@ -4,6 +4,9 @@ members = [
     "crates/core",
     "crates/ipc",
     "crates/store",
+    "crates/provider",
+    "crates/tools",
+    "crates/agent",
     "crates/testkit",
     "bins/manacoded",
     "bins/manacode-cli",
@@ -12,21 +15,24 @@ members = [
 [workspace.package]
 version = "0.1.0"
 edition = "2021"
-rust-version = "1.83"
+rust-version = "1.89"
 license = "MIT OR Apache-2.0"
 publish = false
 repository = "https://github.com/aligurgi4/manacode"
 
 [workspace.dependencies]
-chrono = { version = "=0.4.39", default-features = false, features = ["clock", "std"] }
 clap = { version = "=4.5.23", features = ["derive"] }
-rusqlite = { version = "=0.32.1", features = ["bundled"] }
-serde = { version = "=1.0.217", features = ["derive"] }
-serde_json = "=1.0.134"
-thiserror = "=2.0.9"
-tokio = { version = "=1.43.0", features = ["macros", "rt", "rt-multi-thread"] }
+nix = { version = "=0.29.0", features = ["fs", "dir", "poll", "socket", "user", "signal", "process"] }
+rusqlite = { version = "=0.41.0", features = ["bundled"] }
+serde = { version = "=1.0.220", features = ["derive"] }
+serde_json = "=1.0.157"
+signal-hook = "=0.3.17"
+thiserror = "=2.0.12"
+async-trait = "=0.1.86"
+tokio = { version = "=1.53.3", features = ["macros", "rt-multi-thread", "sync", "time", "net", "io-util", "process"] }
+reqwest = { version = "=0.12.12", default-features = false, features = ["json"] }
 tracing = "=0.1.41"
-tracing-subscriber = { version = "=0.3.19", features = ["fmt"] }
+tracing-subscriber = { version = "=0.3.20", features = ["fmt"] }
 
 [workspace.lints.rust]
 unsafe_code = "forbid"

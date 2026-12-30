@@ -9,9 +9,19 @@ publish.workspace = true
 repository.workspace = true
 
 [dependencies]
-manacode-core = { path = "../../crates/core" }
+async-trait.workspace = true
+manacode-agent = { path = "../../crates/agent", version = "0.1.0" }
+manacode-core = { path = "../../crates/core", version = "0.1.0" }
+manacode-ipc = { path = "../../crates/ipc", version = "0.1.0" }
+manacode-store = { path = "../../crates/store", version = "0.1.0" }
+manacode-provider = { path = "../../crates/provider", version = "0.1.0" }
+manacode-tools = { path = "../../crates/tools", version = "0.1.0" }
+nix.workspace = true
+serde_json.workspace = true
+signal-hook.workspace = true
 tracing.workspace = true
 tracing-subscriber.workspace = true
+tokio.workspace = true
 
 [lints]
 workspace = true

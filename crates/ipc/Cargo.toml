@@ -8,5 +8,17 @@ license.workspace = true
 publish.workspace = true
 repository.workspace = true
 
+[dependencies]
+manacode-agent = { path = "../agent", version = "0.1.0" }
+manacode-core = { path = "../core", version = "0.1.0" }
+manacode-store = { path = "../store", version = "0.1.0" }
+manacode-provider = { path = "../provider", version = "0.1.0" }
+manacode-tools = { path = "../tools", version = "0.1.0" }
+serde_json.workspace = true
+tracing.workspace = true
+
+[dev-dependencies]
+tokio.workspace = true
+
 [lints]
 workspace = true

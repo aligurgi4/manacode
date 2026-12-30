@@ -9,12 +9,12 @@ publish.workspace = true
 repository.workspace = true
 
 [dependencies]
-manacode-core = { path = "../core" }
+manacode-core = { path = "../core", version = "0.1.0" }
 serde_json.workspace = true
 
 [dev-dependencies]
-manacode-ipc = { path = "../ipc" }
-manacode-store = { path = "../store" }
+manacode-ipc = { path = "../ipc", version = "0.1.0" }
+manacode-store = { path = "../store", version = "0.1.0" }
 
 [lints]
 workspace = true

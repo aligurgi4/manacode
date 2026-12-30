@@ -10,7 +10,12 @@ repository.workspace = true
 
 [dependencies]
 clap.workspace = true
-manacode-core = { path = "../../crates/core" }
+crossterm = "=0.28.1"
+manacode-core = { path = "../../crates/core", version = "0.1.0" }
+manacode-ipc = { path = "../../crates/ipc", version = "0.1.0" }
+nix.workspace = true
+ratatui = "=0.29.0"
+serde_json.workspace = true
 
 [lints]
 workspace = true

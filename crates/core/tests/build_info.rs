@@ -1,4 +1,4 @@
-//! Integration tests for core build metadata and Tokio runtime startup.
+//! Integration tests for core build metadata.
 
 use manacode_core::{BuildInfo, VERSION};
 
@@ -9,9 +9,4 @@ fn current_build_info_matches_package_version() {
     assert_eq!(info.name, "manacode-core");
     assert_eq!(info.version, VERSION);
     assert!(!info.version.is_empty());
-}
-
-#[tokio::test]
-async fn tokio_runtime_starts() {
-    tokio::task::yield_now().await;
 }
