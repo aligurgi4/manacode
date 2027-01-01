@@ -1,4 +1,3 @@
-![Uploading image.png…]()
 # MANACODE
 
 <p align="center">
