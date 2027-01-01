@@ -1,4 +1,5 @@
-<img width="1672" height="941" alt="image" src="https://github.com/user-attachments/assets/b2255171-24c4-44a9-a57e-1cdcc01097b8" />
+<img width="1223" height="397" alt="image" src="https://github.com/user-attachments/assets/7e00ddf8-4bfc-4709-94b1-880583d3e7c4" />
+
 
 # MANACODE
 
